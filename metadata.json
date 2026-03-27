@@ -1,0 +1,7 @@
+{
+  "name": "Imane's Birthday Surprise",
+  "description": "A heartfelt and interactive birthday experience for Imane featuring virtual candle blowing, a special friendship letter, and magic surprises.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
